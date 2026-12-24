@@ -51,6 +51,7 @@ sudo python3 maisto_pi.py --test
 The headlights should flash for about five seconds. The car does not move.
 
 ### 2. Pair the controller
+If the controller is already paired with a PS5, shut the console down first. Otherwise the PS5 may connect to it before the Pi can.
 
 Run `bluetoothctl`, then type `scan on`. Hold **Create** and **PS** together until the light flashes quickly. When `DualSense Wireless Controller` appears, use the address shown next to it:
 
